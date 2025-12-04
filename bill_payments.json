@@ -1,0 +1,148 @@
+[
+    {
+        "timestamp": "2025-11-29 19:31:03",
+        "customer_name": "Ayush",
+        "outlet": "Snapeats",
+        "items": {
+            "Ice Cream": 3
+        },
+        "subtotal": 135.0,
+        "discount_percent": 0,
+        "discount_amount": 0.0,
+        "freebie": "",
+        "total_amount": 135.0,
+        "payment_method": "\ud83c\udfe6 Online Payment",
+        "delivery_address": "Hostel C11, Room 1119",
+        "status": "Completed"
+    },
+    {
+        "timestamp": "2025-11-29 14:15:32",
+        "customer_name": "Priya Sharma",
+        "outlet": "Kathi House",
+        "items": {
+            "Paneer Schezwan Rolls": 2,
+            "Chole Bhature": 1
+        },
+        "subtotal": 300.0,
+        "discount_percent": 10,
+        "discount_amount": 30.0,
+        "freebie": "",
+        "total_amount": 270.0,
+        "payment_method": "\ud83c\udfe6 Online Payment",
+        "delivery_address": "Hostel D3, Room 305",
+        "upi_id": "priya.sharma@okaxis",
+        "status": "Completed"
+    },
+    {
+        "timestamp": "2025-11-29 15:45:10",
+        "customer_name": "Rohit Kumar",
+        "outlet": "Chai Ok",
+        "items": {
+            "Cold Coffee": 2,
+            "Veg Burger": 1
+        },
+        "subtotal": 230.0,
+        "discount_percent": 0,
+        "discount_amount": 0.0,
+        "freebie": "",
+        "total_amount": 230.0,
+        "payment_method": "\ud83d\udcb0 Cash on Delivery",
+        "delivery_address": "Hostel C8, Room 812",
+        "upi_id": "",
+        "status": "Completed"
+    },
+    {
+        "timestamp": "2025-11-29 16:20:45",
+        "customer_name": "Ananya Singh",
+        "outlet": "Snapeats",
+        "items": {
+            "Veg Momos Steamed": 1,
+            "Ice Cream": 2
+        },
+        "subtotal": 243.0,
+        "discount_percent": 10,
+        "discount_amount": 24.3,
+        "freebie": "",
+        "total_amount": 218.7,
+        "payment_method": "\ud83c\udfe6 Online Payment",
+        "delivery_address": "Hostel D1, Room 102",
+        "upi_id": "ananya.singh@idfcbank",
+        "status": "Completed"
+    },
+    {
+        "timestamp": "2025-11-29 17:30:15",
+        "customer_name": "Vikram Patel",
+        "outlet": "Quench",
+        "items": {
+            "Banana Shake": 1,
+            "Veg Paneer Wrap": 2
+        },
+        "subtotal": 250.0,
+        "discount_percent": 10,
+        "discount_amount": 25.0,
+        "freebie": "",
+        "total_amount": 225.0,
+        "payment_method": "\ud83c\udfe6 Online Payment",
+        "delivery_address": "Hostel C11, Room 1101",
+        "upi_id": "vikram.patel@okaxis",
+        "status": "Completed"
+    },
+    {
+        "timestamp": "2025-11-29 21:37:09",
+        "customer_name": "Ayush",
+        "outlet": "Snapeats",
+        "items": {
+            "Veg Sandwich": 3,
+            "Tomato Soup": 7,
+            "Hot Coffee": 4,
+            "Paneer Roll": 4
+        },
+        "subtotal": 1416.0,
+        "discount_percent": 30,
+        "discount_amount": 424.79999999999995,
+        "freebie": "750 ml COKE Free",
+        "total_amount": 991.2,
+        "payment_method": "\ud83c\udfe6 Online Payment",
+        "delivery_address": "Hostel C11, Room 1119",
+        "upi_id": "ayushpratap026@gmail.com",
+        "status": "Completed"
+    },
+    {
+        "timestamp": "2025-11-29 21:47:14",
+        "customer_name": "Ayush",
+        "outlet": "Snapeats",
+        "items": {
+            "Veg Sandwich": 4,
+            "Tomato Soup": 5
+        },
+        "subtotal": 671.0,
+        "discount_percent": 30,
+        "discount_amount": 201.3,
+        "freebie": "750 ml COKE Free",
+        "total_amount": 469.7,
+        "payment_method": "\ud83c\udfe6 Online Payment",
+        "delivery_address": "Hostel C11, Room 1119",
+        "upi_id": "aaednj;oadnsanopdamn",
+        "status": "Completed"
+    },
+    {
+        "timestamp": "2025-11-30 23:19:52",
+        "customer_name": "Ayush",
+        "outlet": "Snapeats",
+        "items": {
+            "Hot Coffee": 3,
+            "Veg Sandwich": 3,
+            "Malai Paneer Tikka": 4,
+            "Tomato Soup": 5
+        },
+        "subtotal": 1733.0,
+        "discount_percent": 30,
+        "discount_amount": 519.9000000000001,
+        "freebie": "750 ml COKE Free",
+        "total_amount": 1213.1,
+        "payment_method": "\ud83c\udfe6 Online Payment",
+        "delivery_address": "Hostel C11, Room 1119",
+        "upi_id": "dohuohdwo;hwrhwrhipwhrphrwh@84099889",
+        "status": "Completed"
+    }
+]
